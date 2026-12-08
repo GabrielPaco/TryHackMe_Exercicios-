@@ -57,7 +57,7 @@ Ao acessar o IP no navegador, encontrei o conversor de Markdown para PDF:
 Em seguida, rodei o **gobuster** para descobrir diretórios escondidos:
 
 ```bash
-ggobuster dir -u http://10.64.156.189 -w /usr/share/wordlists/dirbuster/directory-list-2.3-small.txt
+gobuster dir -u http://10.64.156.189 -w /usr/share/wordlists/dirbuster/directory-list-2.3-small.txt
 ```
 
 O gobuster encontrou a rota **`/admin`**. Ao acessá-la diretamente:
