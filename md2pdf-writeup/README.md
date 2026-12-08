@@ -2,11 +2,6 @@
 
 > Sala sobre **SSRF (Server-Side Request Forgery)** em um conversor de Markdown para PDF.
 
-![Plataforma](https://img.shields.io/badge/Plataforma-TryHackMe-212C42?logo=tryhackme)
-![Categoria](https://img.shields.io/badge/Categoria-Web-blue)
-![Vulnerabilidade](https://img.shields.io/badge/Vuln-SSRF-red)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADda-brightgreen)
-
 ---
 
 ## 📌 Resumo
