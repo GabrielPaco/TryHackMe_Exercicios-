@@ -31,7 +31,7 @@ A aplicação **MD2PDF** converte texto Markdown em PDF. O problema é que o con
 Comecei com um scan de portas e versões:
 
 ```bash
-nmap -sV <IP_ALVO>
+nmap -sV 10.64.156.189
 ```
 
 ![Resultado do nmap](images/02-nmap.png)
@@ -57,10 +57,8 @@ Ao acessar o IP no navegador, encontrei o conversor de Markdown para PDF:
 Em seguida, rodei o **gobuster** para descobrir diretórios escondidos:
 
 ```bash
-gobuster dir -u http://<IP_ALVO> -w /usr/share/wordlists/dirb/common.txt
+ggobuster dir -u http://10.64.156.189 -w /usr/share/wordlists/dirbuster/directory-list-2.3-small.txt
 ```
-
-> ⚠️ Ajuste o comando e a wordlist para o que você realmente usou.
 
 O gobuster encontrou a rota **`/admin`**. Ao acessá-la diretamente:
 
